@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--
+    <style>
+        .success{
+            color:green;    
+        }
+        .weak{
+            color:red;    
+        }
+    </style>
+  
+    <style>
+        .grandfather{
+            border:2px solid black;
+            padding:10px;
+            margin:10px;
+        }
+        .father{
+            border:2px solid blue;
+            padding:10px;
+            margin:10px;
+        }
+        .son{
+            border:2px solid red;
+            padding:10px;
+            margin:10px;
+        }
+    </style>
+      -->
+
+    <style>
+        ul{
+            list-style-type:none;
+            padding: 0;
+        }
+        li{
+            background-color: yellowgreen;
+            margin: 10px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            cursor: pointer;
+
+        }
+    </style>
+
+</head>
+<body>
+    <!--<button id="btn">clickme</button>
+    <script>
+        const button=document.getElementById("btn");
+        button.addEventListener("dblclick",function(){ //anonymous function
+            alert("button clicked");
+        });
+    </script>
+   
+
+   
+
+    <input type="text" id="username" placeholder="enter username">
+    <p id="result"></p>
+    <script>
+        const username=document.getElementById("username");
+        const result=document.getElementById("result");
+        username.addEventListener("keyup",function(){
+            if(username.value.length>=6){
+                result.innerText="valid username";
+
+                result.className="success";
+            }else{
+                result.innerText="invalid username";
+                result.className="weak";
+            }
+        }
+
+
+        )
+    </script>
+
+    <p id="res"></p> 
+<script> 
+function changeCourse(select){ 
+    const a=document.getElementById("res") 
+    a. innerText="selected course "+select.value;  
+}
+</script>
+
+bubble capturing
+
+
+<div class="grandfather">
+    Grandfather
+    <div class="father">
+        Father
+        <div class="son">
+            Son
+        </div>
+    </div>
+</div> 
+<script>
+    const son=document.querySelector(".son");
+    const father=document.querySelector(".father");
+    const grandFather=document.querySelector(".grandfather");
+
+    son.addEventListener("click",function(event){
+        console.log("son clicked");
+        event.stopPropagation(); //stop bubbling
+    },true);
+
+    father.addEventListener("click",function(){
+        console.log("father clicked");
+        event.stopPropagation(); //stop bubbling
+        
+    },true )//capture phase);
+
+    grandFather.addEventListener("click",function(){
+        console.log("grandfather clicked");
+        event.stopPropagation(); //stop bubbling
+        
+    },true )//capture phase);
+</script>   
+-->
+
+<!-- time delation-->
+
+<button id="addItem">Add Item</button>
+<ul id="itemList">
+    <li>Item 1 </li>
+    <li>Item 2 </li>
+    <li>Item 3 </li>
+</ul>
+<!--<input type="text" id="username" placeholder="enter username">
+<script>
+    const ai=document.getElementById("addItem");
+    const il=document.getElementById("itemList");
+    ai.addEventListener("click",function(){
+        const ni=document.createElement("li")
+        ni.innerText=document.getElementById("username").value;
+        il.appendChild(ni);
+    })
+
+</script>
+-->
+<script>
+    const itemList=document.getElementById("itemList");
+    itemList.addEventListener("click",(event)=>{
+        if(event.target.tagName=="LI"){
+            console.log(`You clicked on ${event.target.textContent}`)
+            event.target.style.backgroundColor="lightgray";
+        }
+    })
+    constaddItem=document.getElementById("addItem");
+    addItem.addEventListener("click",()=>{
+        const newItem=document.createElement("li");
+        newItem.innerText=`Item ${itemList.children.length +1}`;
+        itemList.appendChild(newItem);
+    })
+   
+</script>
+<h3>
+    my name is
+</h3>
+<input
+ 
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <style>
+        body {
+            background-color: #17171b;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .converter-card {
+            background-color: #222225;
+            border-radius: 20px;
+            padding: 30px;
+            width: 650px;
+            border: 1px solid #444;
+        }
+        .swap-btn {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            border: 1px solid #555;
+            background-color: #1b1b1d;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 22px;
+            margin: 30px auto;
+            cursor: pointer;
+        }
+        select, input {
+            background-color: #111;
+            border: 1px solid #444;
+            color: white;
+            border-radius: 10px;
+        }
+    </style>
+
+    <title>Currency Converter</title>
+</head>
+
+<body>
+
+   <div class="container mt-5 ">
+
+    <div class="text-center py-3 rounded-top border border-secondary bg-dark">
+        <h3 class="text-light">Currency Converter</h3>
+    </div>
+
+    <!-- Perfect dividing line -->
+    <div class="border-top border-secondary"></div>
+
+    <div class="p-4 border border-secondary border-top-0 rounded-bottom bg-dark">
+        
+        <!-- Input Row -->
+        <div class="row g-3">
+            <div class="col-sm-10">
+                <input type="number" class="form-control bg-black text-light" value="90">
+            </div>
+
+            <div class="col-sm-2">
+                <select class="form-select bg-black text-light">
+                    <option>USD</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Swap Button -->
+        <div class="d-flex justify-content-center my-4">
+            <button class="btn btn-outline-light rounded-circle px-3 py-3">
+                <i class="fa fa-arrow-down"></i><br>
+                <i class="fa fa-arrow-up"></i>
+            </button>
+        </div>
+
+        <!-- Output Row -->
+        <div class="row g-3">
+            <div class="col-md-8">
+                <input type="text" class="form-control bg-black text-light" value="8091.90">
+            </div>
+
+            <div class="col-md-2">
+                <select class="form-select bg-black text-light">
+                    <option>INR</option>
+                </select>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

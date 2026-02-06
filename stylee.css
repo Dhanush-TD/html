@@ -1,0 +1,45 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Sticky Header */
+.sticky {
+    position: sticky;
+    top: 0;
+    background: yellow;
+    padding: 12px;
+    font-weight: bold;
+    border-bottom: 2px solid black;
+}
+
+/* Main container */
+.container {
+    position: relative;
+    height: 600px;
+    border-bottom: 2px solid black;
+    padding: 20px;
+}
+
+/* Relative text */
+.relative-box {
+    position: relative;
+    top: 10px;
+    left: 10px;
+}
+
+/* Absolute text */
+.absolute-box {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+/* Fixed text */
+.fixed-box {
+    position: fixed;
+    bottom: 10px;
+    left: 10px;
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h2>Currency Converted</h2>
+    <input type="">
+
+    
+    <!--
+    <script>
+        console.log("starting...");
+        setTimeout(()=>{
+            console.log("Inside timeout");
+        },2000);
+        console.log("ending...");
+
+       -----promises------
+         a promises is an object representing eventual completion or failure of an asynchronous operation
+    </script>
+    <script>
+    const promise=new Promise((resolve,reject)=>{
+        const success=false;
+        if(success){
+            resolve("Operation was successful");
+        }else{
+            reject("Operation failed");
+        }
+    });
+    promise.then((message)=>{
+        console.log("Success: "+message);
+    }).catch((message)=>{
+        console.log("Error: "+message);
+    });
+    </script>
+        
+<script>
+    function atm(amt,withdrawl){
+        return new Promise((resolve,reject)=>{
+            if(withdrawl<=amt){
+                resolve("collect your cash: "+withdrawl);
+            }else{
+                reject("insufficient balance");
+            };
+        });
+    }
+
+    atm(10000,11000).then((message)=>{
+        console.log("Success: "+message);
+    }).catch((message)=>{
+        console.log("Error: "+message);
+    });
+
+
+
+</script>
+
+
+<script>
+    var a = fetch("https://geek-jokes.sameerkumar.website/api?format=json");
+        a.then((res)=>res.json()).then((data)=>console.log(data.joke)).catch((error)=>console.log("Error:", error)
+);
+</script>
+-->
+   
+
+
+
+   
+</body>
+</html>

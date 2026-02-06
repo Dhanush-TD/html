@@ -1,0 +1,11 @@
+.scale-120{
+    transform: scale(2.7);
+    
+}
+
+#container-1-1:hover,
+#container-1-2:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 20px rgba(60, 60, 59, 0.8);
+    transition: transform 0.3s ease-in-out;
+}

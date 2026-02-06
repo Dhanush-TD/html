@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--
+    array methods
+     push
+        pop         
+        map
+        filter
+        reduce
+    
+<script>
+    var a=[10,20,30,40,50]; 
+    document.writeln(a+"<br>");
+    a.push(60);
+    document.writeln("after push "+a+"<br>"); 
+    a.pop();
+    document.writeln("after pop "+a+"<br>");  
+
+</script>
+-->
+<!--<script>
+    const mark=[45,67,89,23,78,90,56];
+    const updatedMarks=[];
+    for(let i=0;i<mark.length;i++){
+        updatedMarks.push(mark[i]+5);
+    }
+    document.writeln(updatedMarks);
+    
+    //const updatedMarks2=mark.map(function(m){
+    //    return m+5;
+    //});
+
+    const updatedMarks3=mark.map(m=>m+5);
+
+    document.writeln("<br>using map "+updatedMarks3);
+
+</script> 
+<script>
+    const mark=[45,67,89,23,78,90,56];
+    const filteredMarks=mark.filter(m=>m%2==0);
+    document.writeln("even numbers are: "+filteredMarks+"<br>");
+
+    for(let i=0;i<filteredMarks.length;i++){
+        if(filteredMarks[i]%2==0)
+        document.writeln(filteredMarks[i]+" ");
+    }
+</script>
+<script>
+    const mark=[45,67,89,23,78,90,56];
+    const total=mark.reduce((sum,m)=>sum+m);
+    // sum=0,m=45 => sum=45
+    // sum=45,m=67 => sum=112       
+    // sum=112,m=89 => sum=201
+    // sum=201,m=23 => sum=224
+    // sum=224,m=78 => sum=302
+    // sum=302,m=90 => sum=392
+    // sum=392,m=56 => sum=448
+    document.writeln("total is: "+total+"<br>");
+</script>
+-->
+
+<script>
+    // // call back function is a function passed as an argument to another function
+    function greet(name,callback){
+        document.writeln("hi "+name+"<br>");
+        callback();
+    }
+    function callMe(){
+        document.writeln("I am callback function");
+    }
+    greet("john",callMe);
+
+    //with arguments
+    function greet2(name,callback){
+        document.writeln("hi "+name+"<br>");
+        callback(name);
+    }       
+    function callMe2(name){
+        document.writeln("I am callback function "+name);
+    }
+    greet2("jane",callMe2);
+</script>
+</body>
+</html>

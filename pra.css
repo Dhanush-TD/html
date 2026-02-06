@@ -1,0 +1,54 @@
+
+#hr1{
+    border: 2px solid black;
+
+}
+#fg{
+    background-color: #c3cbb3
+}
+#var{
+    margin: 80px px ;
+}
+
+/* Section background similar to example */
+.intro-section {
+  background-color: #e9e7dd;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Thin margin lines */
+.margin-lines::before,
+.margin-lines::after {
+  content: "";
+  position: absolute;
+  left: 40px;
+  right: 40px;
+  top: 40px;
+  bottom: 40px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  pointer-events: none;
+}
+
+#fgh{
+  background-color: #e9e7dd;
+}
+
+#rr{
+  background-color: #edd1ac;
+}
+
+#gyj{
+  border: 2px solid ;
+ 
+}
+#ss1{
+  background-color: white;
+}
+#ss2{
+  background-color: #7e826b;
+}
+
+#ffr,#fft{
+  color:#a3a395;;
+}

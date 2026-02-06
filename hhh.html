@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .two{
+            margin-top: 20px;
+            padding: 10px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <!--
+    Accessing method
+-getElementById
+-getElementsByTagName
+-getElementsByClassName
+-getElementsByName
+-QuerySelector
+-QuerySelectorA11
+
+Manipulating method
+-innerText
+-innerHtml
+-style
+-classList
+-appendChild
+-removeChild
+    --> 
+
+<!-- 
+<h2 id="one">DOM</h2>
+<p class="two">para1</p>
+<p class="two">para2</p>
+<p>para3</p>
+<div class="three">div1</div>
+<div class="three">div2</div>
+<div class="three1">div1</div>
+<div class="three1">div2</div>
+
+<button onclick="DOMAccess()">clickme</button>
+<script>
+    function DOMAccess (){
+        const title=document.getElementById("one");//DOM
+        title.style.color="Blue";
+        const para=document.getElementsByClassName("two");
+        //para[1].style.color="red";
+        //para[0].style.color="green";
+        for(let i=0;i<para.length;i++){
+            para[i].style.fontSize="20px";
+            para[i].style.color="green";
+        }
+        while(para.length>0){
+            para[0].remove();
+        }
+        const newpara=document.getElementsByTagName("p");
+        for(let i=0;i<newpara.length;i++){
+            newpara[i].style.fontSize="30px";
+            newpara[i].style.color="purple";
+        }
+        const name=document.querySelector(".three");//first p tag
+        name.style.backgroundColor="lightblue";
+        const div=document.querySelectorAll(".three1");//all p tag
+        //div[0].style.backgroundColor="yellow";
+        for(let i=0;i<div.length;i++){
+            div[i].style.fontSize="25px";
+            div[i].style.color="brown";
+        }
+    }
+</script>
+
+<input type="radio" name="gender" id="" placeholder="hi">Male
+<input type="radio" name="gender" id="" placeholder="bye">Female
+<button onclick="totalGender()">TotalGender</button>
+<script>
+    function totalGender (){
+        const a=document.getElementsByName("gender")
+        document.writeln("TotalGender=", a.length)
+    }
+</script>
+
+
+
+<p id="one">hjh</p>
+<p id="two">jhh</p>
+<div class="three">div1</div>
+<button onclick="manipulating()">click</button>
+<button onclick="creating()">new</button>
+<script>
+    function manipulating(){
+    const a=document.getElementById("one");
+    a.innerText="<b>Welcome to JavaScript</b>"
+    const b=document.getElementById("two");
+    b.innerHTML="<b>Welcome to JavaScript</b>"    
+    document.getElementById("one").style.color="red";
+    document.getElementById("two").classList.add("two");
+
+}
+
+/*function creating(){
+    const newDiv=document.createElement("h1");
+    //newDiv.textContent="New Div";
+    newDiv.innerText="hello world";
+    //document.getElementById("three").remove();
+    //newDiv.style.color="green";
+    //document.body.appendChild(newDiv);
+    document.getElementById("three").appendChild(newDiv);
+    const d=document.getElementById("three");
+    document.getElementById("three").removeChild(d.firstElementChild);
+    //d.removeChild(d.firstElementChild);
+}
+
+
+</script>
+<div id="three">sample</div>
+<div id="container">
+<div id="contain">sample1</div>
+</div>
+<button onclick="addElement()">createNew</button>
+<button onclick="manipulating()">click</button>
+<script>
+function addElement(){
+const div=document.createElement ("h4")
+div.innerText="Hello"
+document.getElementById("container"). appendChild(div)
+const b=document.getElementById("contain")
+document.getElementById("container").removeChild(b)
+}
+</script>
+
+<div onmouseover="mouin()" onmouseout="mouout()" style="width:200px; height:100px; background-color:lightblue; text-align:center; line-height:100px; margin-top:20px;">
+    Hover over me!
+</div>
+    <script>
+        function mouin(){
+            document.body.style.backgroundColor="lightgray";
+            
+        }
+        function mouout(){
+            document.body.style.backgroundColor="white"
+        }
+        
+    
+    <div onmouseover="mouin(this)" onmouseout="mouout(this)" style="width:200px; height:100px; background-color:lightblue; text-align:center; line-height:100px; margin-top:20px;">
+    Hover over me!
+    </div>
+    
+    <script>
+
+    function mouin(div){ 
+        div. style. backgroundColor="green";  
+    }
+    function mouout (div){ 
+        div. style.backgroundColor="red"; 
+    }
+    </script>
+    
+
+    <input type="text" placeholder="enter your name" onkeyup="keyUp(this)" > 
+    <p id="result"></p> 
+    <script> 
+        function keyUp(input){
+             const a= document.getElementById("result")
+              a.innerText=input.value;  
+        }
+    </script>
+
+
+
+<select title="ht" onchange="changeCourse(this) "> 
+    <option value="">Course</option> 
+    <option value="Python">Python</option> 
+    <option value="Java">java</option> 
+</select> 
+
+<p id="res"></p> 
+<script> 
+function changeCourse(select){ 
+    const a=document.getElementById("res") 
+    a. innerText="selected course "+select.value;  
+}
+</script>
+-->
+    
+</body>
+</html>

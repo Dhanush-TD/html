@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--
+    <button ondblclick="handleDoubleClick()">Double-Click Me</button>
+
+<script>
+  function handleDoubleClick() {
+    alert("Button was double-clicked");
+  }
+</script>
+
+<button id="myBtn">Double-Click Me</button>
+
+<script>
+  const btn = document.getElementById("myBtn");
+
+  btn.addEventListener("dblclick", function () {
+    console.log("Double click detected");
+  });
+</script>
+-->
+
+<script>
+    //spread operator
+    const colors1=["red","green"];
+    const colors2=["blue","yellow"];
+    const allColors=[...colors1,...colors2,"pink","purple"];
+    document.writeln(allColors);
+
+    //rest operator
+    function sum(...numbers){
+        let total=0;
+        for(let n of numbers){
+            total+=n;
+        }
+        return total;
+    }   
+    const result=sum(10,20,30,40,50);
+    document.writeln("<br>sum is "+result);
+
+    //destructuring
+    const fruits=["apple","banana","mango"];            
+    const [f1,f2,f3]=fruits;
+    document.writeln("<br>f1: "+f1);
+    document.writeln("<br>f2: "+f2);
+    document.writeln("<br>f3: "+f3);
+
+
+    const colors=["red","green","blue","yellow","pink"];
+    const [c1,c2,,...otherColors]=colors;
+</script>
+<br>
+    
+</body>
+</html>

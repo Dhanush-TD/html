@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    // JavaScript code can be added here
+    console.log("Hello, World!");
+
+    for(let i = 0;i < 5; i++) {
+        console.log("Number: " + i);
+    }
+    c=0
+    for(let i = 0;i < 5; i++) {
+        for(let j = 1;i < 5; i++) {
+            i=console.log(i+ j);
+            c+=i
+        }
+    }
+
+    let movvies = ["Inception", "The Matrix", "Interstellar", "The Dark Knight"];
+    
+    for(let i = 0; i < movvies.length; i++) {
+        console.log("Movie: " + movvies[i]);
+    }
+
+
+    let movies = ["Inception", "The Matrix", "Interstellar", "The Dark Knight"];
+
+movies.forEach(( index , movie) => {
+  console.log(`${movie+ 1}. ${index}`);
+});
+
+
+   //
+
+    function oddrun(n){
+        if(n==0){
+            return "neither odd nor even"
+        }
+        if (n%2==0){
+            return "even"
+        }
+        else if (n%2!=0){
+            return "odd"
+        }
+    }
+
+    console.log(oddrun(5));
+
+    function great(i,j,k){
+        if(i>j && i>k){
+            return i + " is largest"
+        }
+        else if (j>i&& j>k){
+            return j + " is largest"
+        }
+        else{
+            return k + " is largest"
+        }
+    }
+
+    console.log(great(10,20,30));
+
+    function suu(a,b,c,d,e,f,g,h,i,){
+        return a+b+c+d+e+f+g+h+i
+    }
+
+    console.log(suu(44,55,33,77,11,33,55,75,63,23));
+
+    function fac(n){
+        if (n==0 || n==1){
+            return 1
+        }
+        else {
+            return n*fac(n-1)
+        }
+    }
+
+    console.log("Factorial of 5: " + fac(5));
+
+    function fibonacci(n){
+        if (n<0){
+            return "invalid"
+        }
+        else if (n==0){
+            return 0
+        }else if (n==1){
+            return 1
+        }else{
+            return fibonacci(n-1) + fibonacci (n-2)
+        }
+    }
+
+    console.log("Fibonacci of 20: " + fibonacci(20));
+
+    
+    </script>
+</body>
+</html>

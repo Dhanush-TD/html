@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Date and Time</title>
+</head>
+<body>
+
+    <h2>Display Current Date and Time</h2>
+
+    <button onclick="displayDate()">Show Date & Time</button>
+
+    <p id="dateTime"></p>
+
+    <script>
+        function displayDate() {
+            const currentDate = new Date();
+            document.getElementById("dateTime").innerHTML = currentDate;
+            console.log(currentDate);
+        }
+    </script>
+
+</body>
+</html>

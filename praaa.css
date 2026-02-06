@@ -1,0 +1,30 @@
+#dd{
+    background-color: #1f1f32;
+}
+#ss{
+    background-color: #ffb4db;
+}
+
+/* Make all card images uniform */
+.card-img-top {
+  height: 300px;           /* set your desired height (try 250–350px) */
+  object-fit: cover;       /* crop images instead of stretching */
+  object-position: center; /* center the crop area */
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+}
+
+/* Optional: make card bodies have consistent background */
+#ss {
+  background-color: #ffc6f4; /* your pink background */
+}
+
+/* Optional: overall section background */
+.carousel-item img {
+  height: 400px;        /* adjust to your liking: 250px, 300px, etc. */
+  object-fit:fill;    /* crop image instead of stretching */
+  object-position: center;
+  border-radius: 10px;  /* optional, for rounded corners */
+}
+
+ 
